@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LoopWise Labs — AI Growth Accelerator | AI Implementation, Agents &amp; Automation</title>
+  <meta name="description" content="LoopWise Labs is an AI growth accelerator. We implement, engineer and fix AI for businesses: AI agents and automation, AI video, websites, marketing and AI search optimization (SEO, GEO, AEO)." />
+  <link rel="canonical" href="https://loopwiselabs.ai/" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Social previews -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="LoopWise Labs" />
+  <meta property="og:url" content="https://loopwiselabs.ai/" />
+  <meta property="og:title" content="LoopWise Labs — AI Growth Accelerator" />
+  <meta property="og:description" content="We pair careful human work with AI-powered implementations, helping businesses and brands achieve exceptional growth. Your AI doesn’t work? We fix it." />
+  <meta property="og:image" content="https://loopwiselabs.ai/assets/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="LoopWise logo: a caterpillar smoking a pipe" />
+  <meta property="og:locale" content="en_US" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@LoopWiseLabs" />
+  <meta name="twitter:title" content="LoopWise Labs — AI Growth Accelerator" />
+  <meta name="twitter:description" content="We pair careful human work with AI-powered implementations, helping businesses and brands achieve exceptional growth." />
+  <meta name="twitter:image" content="https://loopwiselabs.ai/assets/og-image.jpg" />
+  <meta name="theme-color" content="#ffffff" />
+  <link rel="icon" type="image/png" href="assets/loopwise-mark.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,300;0,400;0,500;0,600;1,800&family=Pixelify+Sans:wght@400;500;600;700&family=Spline+Sans+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Structured data for search engines (keep FAQ text in sync with the visible FAQ) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "ProfessionalService",
+        "@id": "https://loopwiselabs.ai/#org",
+        "name": "LoopWise Labs",
+        "alternateName": "LoopWise",
+        "description": "LoopWise Labs is an AI growth accelerator. We pair careful human work with AI-powered implementations, helping businesses and brands achieve exceptional growth.",
+        "url": "https://loopwiselabs.ai/",
+        "logo": "https://loopwiselabs.ai/assets/loopwise-logo.jpg",
+        "image": "https://loopwiselabs.ai/assets/og-image.jpg",
+        "email": "hello@loopwiselabs.ai",
+        "areaServed": "Worldwide",
+        "sameAs": [
+          "https://www.instagram.com/loopwiselabs/",
+          "https://x.com/LoopWiseLabs",
+          "https://discord.gg/PsxSxHt3C"
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "AI Implementation & Business Transformation"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "AI Video Production & Rendering"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Website Design & Development"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Digital Marketing & Advertising Campaigns"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "AI Agents & Business Process Automation"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "AI Search Optimization (SEO, GEO, AEO)"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://loopwiselabs.ai/#website",
+        "url": "https://loopwiselabs.ai/",
+        "name": "LoopWise Labs",
+        "publisher": {
+          "@id": "https://loopwiselabs.ai/#org"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://loopwiselabs.ai/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What does an “AI growth accelerator” actually do?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "WE COMBINE CLASSIC AGENCY DISCIPLINES (BRAND, WEB, MARKETING, CONTENT) WITH AI TOOLS AND CUSTOM AGENTS. THE RESULT IS MORE OUTPUT, FASTER TESTING AND AUTOMATED OPERATIONS, ALL TIED TO REVENUE AND GROWTH METRICS."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How long does a typical project take?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "MOST WEBSITE AND BRANDING PROJECTS TAKE 3–8 WEEKS. AI VIDEO CAN BE DELIVERED IN DAYS. CAMPAIGNS, SEARCH OPTIMIZATION AND AUTOMATION USUALLY RUN AS ONGOING MONTHLY LOOPS."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the difference between SEO, GEO and AEO?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "SEO RANKS YOU IN TRADITIONAL SEARCH RESULTS. GEO (GENERATIVE ENGINE OPTIMIZATION) HELPS AI MODELS LIKE CHATGPT AND GEMINI CITE YOUR BRAND. AEO (ANSWER ENGINE OPTIMIZATION) MAKES YOUR CONTENT THE DIRECT ANSWER IN SNIPPETS, VOICE SEARCH AND AI OVERVIEWS."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Are AI agents safe to connect to our business systems?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "YES, WHEN THEY ARE BUILT RIGHT. EVERY AGENT WE SHIP HAS SCOPED PERMISSIONS, HUMAN-IN-THE-LOOP CHECKPOINTS WHERE THEY MATTER, LOGGING, AND EVALUATIONS BEFORE AND AFTER LAUNCH."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you work with international clients?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "YES. WE ARE REMOTE-FIRST AND WORK WITH CLIENTS ACROSS TIME ZONES, WITH SHARED SLACK CHANNELS AND WEEKLY CHECK-INS."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do we get started?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "SEND US A MESSAGE BELOW. WE WILL BOOK A FREE 30-MINUTE DISCOVERY CALL, THEN SEND A TAILORED PROPOSAL WITHIN A FEW DAYS."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body id="top">
+
+  <!-- ============ HEADER ============ -->
+  <header class="header">
+    <a href="#top" class="brand" aria-label="LoopWise home">
+      <img src="assets/loopwise-mark.png" alt="" class="brand__mark" width="470" height="300" />
+      <span class="brand__word">LOOPWISE<i class="brand__dots" aria-hidden="true"></i></span>
+    </a>
+
+    <button class="menu-btn" aria-expanded="false" aria-controls="menu">
+      <span class="label-sm">Menu</span>
+      <span class="menu-btn__icon" aria-hidden="true"><i></i><i></i></span>
+    </button>
+
+    <div class="header__col header__contact">
+      <span class="label-sm">Contact</span>
+      <a href="mailto:hello@loopwiselabs.ai" class="mono">HELLO@LOOPWISELABS.AI</a>
+      <a href="#contact" class="mono">BOOK A FREE DISCOVERY CALL</a>
+    </div>
+
+    <div class="header__col header__loc">
+      <span class="label-sm">Studio</span>
+      <span class="mono">AI-NATIVE GROWTH LAB</span>
+      <span class="mono">REMOTE WORLDWIDE</span>
+    </div>
+  </header>
+
+  <!-- ============ MENU OVERLAY ============ -->
+  <nav class="menu" id="menu" aria-hidden="true">
+    <ul class="menu__list">
+      <li><a href="#services"><span class="mono">01</span>Services</a></li>
+      <li><a href="#process"><span class="mono">02</span>Process</a></li>
+      <li><a href="#why"><span class="mono">03</span>Why LoopWise</a></li>
+      <li><a href="#faq"><span class="mono">04</span>FAQ</a></li>
+      <li><a href="#contact"><span class="mono">05</span>Contact</a></li>
+    </ul>
+    <div class="menu__foot mono">
+      <span>HELLO@LOOPWISELABS.AI</span>
+      <span>AI DIGITAL GROWTH AGENCY</span>
+    </div>
+  </nav>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="hero__left">
+        <h1 class="mono hero__type" data-type>AN AI GROWTH ACCELERATOR HELPING BUSINESSES ACHIEVE AI IMPLEMENTATIONS THAT COMPOUND, LOOP AFTER LOOP.</h1>
+        <div class="hero__meta">
+          <span class="label">LoopWise Labs</span>
+          <svg class="asterisk" viewBox="0 0 100 100" aria-hidden="true">
+            <g fill="currentColor">
+              <rect x="43" y="4" width="14" height="92" rx="3"/>
+              <rect x="43" y="4" width="14" height="92" rx="3" transform="rotate(60 50 50)"/>
+              <rect x="43" y="4" width="14" height="92" rx="3" transform="rotate(120 50 50)"/>
+            </g>
+          </svg>
+        </div>
+      </div>
+
+      <figure class="hero__media reveal">
+        <video class="hero__video" src="assets/loopwise-loop.mp4" autoplay muted loop playsinline preload="auto" poster="assets/loopwise-logo.jpg" aria-label="LoopWise animated logo"></video>
+        <figcaption class="mono hero__cap"><span class="dot"></span> LIVE LOOP · 2026</figcaption>
+      </figure>
+
+      <div class="hero__right">
+        <span class="label">AI-Native Studio</span>
+      </div>
+    </section>
+
+    <div class="big-title-row">
+      <p class="pixel big-title" data-scramble>GROW IN LOOPS</p>
+      <svg class="corner-arrow" viewBox="0 0 100 100" aria-hidden="true"><path d="M8 8 H62 V88 M30 66 L62 92 L94 66" fill="none" stroke="currentColor" stroke-width="5"/></svg>
+    </div>
+
+    <!-- ============ MARQUEE ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track mono">
+        <span>AI VIDEO</span><b>*</b><span>WEB DESIGN</span><b>*</b><span>GUIDED TRAINING</span><b>*</b><span>PROFESSIONAL AI ENGINEERING</span><b>*</b><span>AI AGENTS</span><b>*</b><span>SEO · GEO · AEO</span><b>*</b><span>AI TRANSFORMATION</span><b>*</b>
+      </div>
+    </div>
+
+    <!-- ============ SERVICES INDEX ============ -->
+    <section class="section" id="services">
+      <div class="section__head">
+        <span class="mono">OUR EXPERTISE</span>
+        <h2 class="pixel h-xl" data-scramble>SERVICES</h2>
+        <p class="mono section__lede">SIX DISCIPLINES. ONE GROWTH LOOP. EVERY SERVICE PLUGS INTO THE NEXT, SO WHAT WE LEARN IN ONE CHANNEL MAKES THE OTHERS SHARPER.</p>
+      </div>
+
+      <ol class="svc-index">
+        <li><a href="#svc-1"><span class="mono">01</span><span class="svc-index__t">AI Implementation &amp; Business Transformation</span><span class="arrow">→</span></a></li>
+        <li><a href="#svc-2"><span class="mono">02</span><span class="svc-index__t">AI Video Production &amp; Rendering</span><span class="arrow">→</span></a></li>
+        <li><a href="#svc-3"><span class="mono">03</span><span class="svc-index__t">Website Design &amp; Development</span><span class="arrow">→</span></a></li>
+        <li><a href="#svc-4"><span class="mono">04</span><span class="svc-index__t">Digital Marketing &amp; Advertising Campaigns</span><span class="arrow">→</span></a></li>
+        <li><a href="#svc-5"><span class="mono">05</span><span class="svc-index__t">AI Agents &amp; Business Process Automation</span><span class="arrow">→</span></a></li>
+        <li><a href="#svc-6"><span class="mono">06</span><span class="svc-index__t">AI Search Optimization (SEO, GEO, AEO)</span><span class="arrow">→</span></a></li>
+      </ol>
+    </section>
+
+    <!-- ============ SERVICE DETAIL SECTIONS (stacking) ============ -->
+    <section class="stack" aria-label="Service details">
+      <article class="svc" id="svc-1" data-pattern="spiral">
+        <div class="svc__inner">
+          <header class="svc__top">
+            <span class="pixel svc__num">01</span>
+            <div class="svc__meta"><span class="mono">* SERVICE / IMPLEMENTATION</span><a href="#top" class="mono svc__totop"><b>↑</b> RETURN TO TOP</a></div>
+          </header>
+          <div class="svc__body">
+            <div class="svc__text">
+              <h3 class="svc__title">AI Implementation &amp; Business Transformation</h3>
+              <p class="svc__desc">A clear, practical roadmap for adopting AI across your organization. We find the highest-leverage opportunities, run pilots, train your teams and scale what works, with governance built in from day one.</p>
+              <ul class="svc__list mono">
+                <li>Guided implementation &amp; operation</li>
+                <li>Opportunity mapping &amp; roadmaps</li>
+                <li>Pilot design &amp; ROI modelling</li>
+                <li>Team training &amp; enablement</li>
+                <li>Professional AI engineering</li>
+              </ul>
+            </div>
+            <div class="svc__visual"><canvas class="pixfield" aria-hidden="true"></canvas><span class="mono svc__tag">ROADMAP ▸ Q1–Q4</span></div>
+          </div>
+        </div>
+      </article>
+
+
+      <article class="svc" id="svc-2" data-pattern="render">
+        <div class="svc__inner">
+          <header class="svc__top">
+            <span class="pixel svc__num">02</span>
+            <div class="svc__meta"><span class="mono">* SERVICE / MOTION</span><a href="#top" class="mono svc__totop"><b>↑</b> RETURN TO TOP</a></div>
+          </header>
+          <div class="svc__body">
+            <div class="svc__text">
+              <h3 class="svc__title">AI Video Production &amp; Rendering</h3>
+              <p class="svc__desc">Cinematic brand films, product renders and short-form ads, produced with generative AI and finished by human editors. You get studio-grade output in days instead of months, and in every format your channels need.</p>
+              <ul class="svc__list mono">
+                <li>Generative brand &amp; product films</li>
+                <li>3D product rendering &amp; animation</li>
+                <li>AI avatars, voice-over &amp; localization</li>
+                <li>Short-form social &amp; UGC-style ads</li>
+                <li>Motion graphics &amp; logo animation</li>
+              </ul>
+            </div>
+            <div class="svc__visual"><canvas class="pixfield" aria-hidden="true"></canvas><span class="mono svc__tag">RENDER_QUEUE ▸ 4K</span></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="svc" id="svc-3" data-pattern="grid">
+        <div class="svc__inner">
+          <header class="svc__top">
+            <span class="pixel svc__num">03</span>
+            <div class="svc__meta"><span class="mono">* SERVICE / WEB</span><a href="#top" class="mono svc__totop"><b>↑</b> RETURN TO TOP</a></div>
+          </header>
+          <div class="svc__body">
+            <div class="svc__text">
+              <h3 class="svc__title">Website Design &amp; Development</h3>
+              <p class="svc__desc">Fast, beautiful websites built to convert. We combine editorial design with solid engineering, from marketing sites to e-commerce and web apps, all structured so both search engines and AI assistants can read them.</p>
+              <ul class="svc__list mono">
+                <li>UX strategy &amp; UI design</li>
+                <li>Custom &amp; headless development</li>
+                <li>E-commerce &amp; landing pages</li>
+                <li>CMS, integrations &amp; analytics</li>
+                <li>Performance &amp; accessibility</li>
+              </ul>
+            </div>
+            <div class="svc__visual"><canvas class="pixfield" aria-hidden="true"></canvas><span class="mono svc__tag">BUILD ▸ 100 / 100</span></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="svc" id="svc-4" data-pattern="bars">
+        <div class="svc__inner">
+          <header class="svc__top">
+            <span class="pixel svc__num">04</span>
+            <div class="svc__meta"><span class="mono">* SERVICE / GROWTH</span><a href="#top" class="mono svc__totop"><b>↑</b> RETURN TO TOP</a></div>
+          </header>
+          <div class="svc__body">
+            <div class="svc__text">
+              <h3 class="svc__title">Digital Marketing &amp; Advertising Campaigns</h3>
+              <p class="svc__desc">Full-funnel campaigns across search, social and programmatic. AI-driven creative testing and budget optimization keep every dollar working, and each test feeds what we learn back into the next one.</p>
+              <ul class="svc__list mono">
+                <li>Paid search &amp; paid social</li>
+                <li>AI creative testing at scale</li>
+                <li>Funnel &amp; conversion optimization</li>
+                <li>Email, lifecycle &amp; retention</li>
+                <li>Attribution &amp; reporting dashboards</li>
+              </ul>
+            </div>
+            <div class="svc__visual"><canvas class="pixfield" aria-hidden="true"></canvas><span class="mono svc__tag">ROAS ▸ OPTIMIZING</span></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="svc" id="svc-5" data-pattern="nodes">
+        <div class="svc__inner">
+          <header class="svc__top">
+            <span class="pixel svc__num">05</span>
+            <div class="svc__meta"><span class="mono">* SERVICE / AUTOMATION</span><a href="#top" class="mono svc__totop"><b>↑</b> RETURN TO TOP</a></div>
+          </header>
+          <div class="svc__body">
+            <div class="svc__text">
+              <h3 class="svc__title">AI Agents &amp; Business Process Automation</h3>
+              <p class="svc__desc">Custom AI agents and automated workflows that take on repetitive work, from lead qualification and customer support to reporting and operations, connected securely to the tools your team already uses.</p>
+              <ul class="svc__list mono">
+                <li>Custom AI agents &amp; copilots</li>
+                <li>Support &amp; sales assistants</li>
+                <li>Workflow automation &amp; integrations</li>
+                <li>Document &amp; data processing</li>
+                <li>Monitoring, guardrails &amp; evals</li>
+              </ul>
+            </div>
+            <div class="svc__visual"><canvas class="pixfield" aria-hidden="true"></canvas><span class="mono svc__tag">AGENTS ▸ ONLINE</span></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="svc" id="svc-6" data-pattern="scan">
+        <div class="svc__inner">
+          <header class="svc__top">
+            <span class="pixel svc__num">06</span>
+            <div class="svc__meta"><span class="mono">* SERVICE / SEARCH</span><a href="#top" class="mono svc__totop"><b>↑</b> RETURN TO TOP</a></div>
+          </header>
+          <div class="svc__body">
+            <div class="svc__text">
+              <h3 class="svc__title">AI Search Optimization <span class="nowrap">(SEO, GEO, AEO)</span></h3>
+              <p class="svc__desc">Be the answer wherever people search. We optimize for Google, and for AI engines like ChatGPT, Gemini, Perplexity and Claude, through technical SEO, generative engine optimization and answer engine optimization.</p>
+              <ul class="svc__list mono">
+                <li>SEO · technical &amp; content</li>
+                <li>GEO · generative engine visibility</li>
+                <li>AEO · answer &amp; snippet targeting</li>
+                <li>Structured data &amp; entity building</li>
+                <li>AI visibility tracking &amp; reporting</li>
+              </ul>
+            </div>
+            <div class="svc__visual"><canvas class="pixfield" aria-hidden="true"></canvas><span class="mono svc__tag">INDEX ▸ CITED</span></div>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- ============ PROCESS ============ -->
+    <section class="section section--grey" id="process">
+      <div class="section__head">
+        <span class="mono">:: HOW WE WORK</span>
+        <h2 class="pixel h-xl" data-scramble>THE LOOP</h2>
+        <p class="mono section__lede">GROWTH IS NOT A ONE-OFF PROJECT. IT IS A LOOP: EACH CYCLE MAKES THE NEXT ONE FASTER, SMARTER AND CHEAPER.</p>
+      </div>
+      <div class="loop">
+        <div class="loop__step reveal">
+          <span class="pixel loop__n">01</span>
+          <h4>Discover</h4>
+          <p class="mono">AUDIT, RESEARCH AND DATA. WE MAP WHERE YOU ARE AND WHERE THE QUICKEST WINS ARE.</p>
+        </div>
+        <div class="loop__step reveal">
+          <span class="pixel loop__n">02</span>
+          <h4>Design</h4>
+          <p class="mono">STRATEGY, CREATIVE AND SYSTEMS ARCHITECTURE, BUILT AROUND MEASURABLE GOALS.</p>
+        </div>
+        <div class="loop__step reveal">
+          <span class="pixel loop__n">03</span>
+          <h4>Deploy</h4>
+          <p class="mono">WE SHIP FAST AND IN PRODUCTION: SITES, CAMPAIGNS, CONTENT AND AGENTS.</p>
+        </div>
+        <div class="loop__step reveal">
+          <span class="pixel loop__n">04</span>
+          <h4>Loop</h4>
+          <p class="mono">MEASURE, LEARN, OPTIMIZE, REPEAT. EVERY CYCLE COMPOUNDS THE LAST.</p>
+        </div>
+        <svg class="loop__ring" viewBox="0 0 200 200" aria-hidden="true">
+          <circle cx="100" cy="100" r="90" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="3 6"/>
+          <circle class="loop__dot" cx="100" cy="10" r="5" fill="#0099ff"/>
+        </svg>
+      </div>
+    </section>
+
+    <!-- ============ WHY ============ -->
+    <section class="section" id="why">
+      <div class="section__head">
+        <span class="mono">WHY LOOPWISE</span>
+        <h2 class="pixel h-xl" data-scramble>ADVANTAGES</h2>
+      </div>
+      <div class="adv">
+        <article class="adv__card reveal">
+          <span class="mono adv__k">*AI-NATIVE</span>
+          <h4>AI in every workflow</h4>
+          <p class="mono">FASTER OUTPUT · LOWER COST</p>
+          <a href="#contact" class="adv__link mono">LEARN MORE <span>→</span></a>
+        </article>
+        <article class="adv__card reveal">
+          <span class="mono adv__k">*CRAFT</span>
+          <h4>Taste, not templates</h4>
+          <p class="mono">HUMAN-LED CREATIVE DIRECTION</p>
+          <a href="#contact" class="adv__link mono">LEARN MORE <span>→</span></a>
+        </article>
+        <article class="adv__card reveal">
+          <span class="mono adv__k">*COMPOUNDING</span>
+          <h4>Built to loop</h4>
+          <p class="mono">EVERY CYCLE IMPROVES THE NEXT</p>
+          <a href="#contact" class="adv__link mono">LEARN MORE <span>→</span></a>
+        </article>
+        <article class="adv__card reveal">
+          <span class="mono adv__k">*TRANSPARENT</span>
+          <h4>Clear reporting</h4>
+          <p class="mono">LIVE DASHBOARDS · WEEKLY UPDATES</p>
+          <a href="#contact" class="adv__link mono">LEARN MORE <span>→</span></a>
+        </article>
+        <article class="adv__card reveal">
+          <span class="mono adv__k">*END-TO-END</span>
+          <h4>One partner, full stack</h4>
+          <p class="mono">BRAND → WEB → ADS → AUTOMATION</p>
+          <a href="#contact" class="adv__link mono">LEARN MORE <span>→</span></a>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT / MANIFESTO ============ -->
+    <section class="manifesto">
+      <div class="manifesto__tags mono">
+        <span># AI-NATIVE</span><span>* THE LOOPWISE WAY</span><span>:: GROWTH DNA</span>
+      </div>
+      <p class="manifesto__text reveal">LoopWise is an AI growth accelerator. We pair careful human work with AI-powered implementations, helping businesses and brands achieve exceptional growth. <em>Your AI doesn’t work? We fix it. Is your AI limited? We improve&nbsp;it.</em></p>
+
+      <!-- Brand strip: PLACEHOLDER marks — replace each <li> with your real client logos (SVG/PNG) -->
+      <div class="brands reveal" aria-label="Brands we have worked with">
+        <ul class="brands__track">
+          <li class="bl bl--img"><img src="assets/clients/ring.png" alt="Ring" class="bl__img bl__img--ring" /></li>
+          <li class="bl bl--orbita"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="17" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="27" cy="13" r="6" fill="currentColor"/></svg>orbita</li>
+          <li class="bl bl--img"><img src="assets/clients/asana.png" alt="Asana" class="bl__img bl__img--asana" /></li>
+          <li class="bl bl--img"><img src="assets/clients/fresh-bellies.png" alt="Fresh Bellies" class="bl__img bl__img--fresh" /></li>
+          <li class="bl bl--kora">KORA</li>
+          <li class="bl bl--img"><img src="assets/clients/dude-wipes.png" alt="Dude Wipes" class="bl__img bl__img--dude" /></li>
+          <li class="bl bl--img"><img src="assets/clients/torras.png" alt="Torras" class="bl__img bl__img--torras" /></li>
+          <li class="bl bl--bright">BRIGHTSMITH</li>
+          <li class="bl bl--img"><img src="assets/clients/scrub-daddy.png" alt="Scrub Daddy" class="bl__img bl__img--scrub" /></li>
+          <li class="bl bl--drop"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3 C28 14 33 20 33 26 a13 13 0 0 1 -26 0 C7 20 12 14 20 3Z" fill="currentColor"/><path d="M14 26 a6 6 0 0 0 6 6" stroke="#232324" stroke-width="2.5" fill="none"/></svg></li>
+        </ul>
+      </div>
+      <div class="timeline mono" aria-hidden="true">
+        <span>2022</span><span>NOW</span>
+        <i class="timeline__bar"></i>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="section" id="faq">
+      <div class="section__head">
+        <span class="mono">QUESTIONS</span>
+        <h2 class="pixel h-xl" data-scramble>FAQ</h2>
+      </div>
+      <div class="faq">
+        <details class="faq__item">
+          <summary><span>What does an “AI growth accelerator” actually do?</span><i aria-hidden="true"></i></summary>
+          <p class="mono">WE COMBINE CLASSIC AGENCY DISCIPLINES (BRAND, WEB, MARKETING, CONTENT) WITH AI TOOLS AND CUSTOM AGENTS. THE RESULT IS MORE OUTPUT, FASTER TESTING AND AUTOMATED OPERATIONS, ALL TIED TO REVENUE AND GROWTH METRICS.</p>
+        </details>
+        <details class="faq__item">
+          <summary><span>How long does a typical project take?</span><i aria-hidden="true"></i></summary>
+          <p class="mono">MOST WEBSITE AND BRANDING PROJECTS TAKE 3–8 WEEKS. AI VIDEO CAN BE DELIVERED IN DAYS. CAMPAIGNS, SEARCH OPTIMIZATION AND AUTOMATION USUALLY RUN AS ONGOING MONTHLY LOOPS.</p>
+        </details>
+        <details class="faq__item">
+          <summary><span>What is the difference between SEO, GEO and AEO?</span><i aria-hidden="true"></i></summary>
+          <p class="mono">SEO RANKS YOU IN TRADITIONAL SEARCH RESULTS. GEO (GENERATIVE ENGINE OPTIMIZATION) HELPS AI MODELS LIKE CHATGPT AND GEMINI CITE YOUR BRAND. AEO (ANSWER ENGINE OPTIMIZATION) MAKES YOUR CONTENT THE DIRECT ANSWER IN SNIPPETS, VOICE SEARCH AND AI OVERVIEWS.</p>
+        </details>
+        <details class="faq__item">
+          <summary><span>Are AI agents safe to connect to our business systems?</span><i aria-hidden="true"></i></summary>
+          <p class="mono">YES, WHEN THEY ARE BUILT RIGHT. EVERY AGENT WE SHIP HAS SCOPED PERMISSIONS, HUMAN-IN-THE-LOOP CHECKPOINTS WHERE THEY MATTER, LOGGING, AND EVALUATIONS BEFORE AND AFTER LAUNCH.</p>
+        </details>
+        <details class="faq__item">
+          <summary><span>Do you work with international clients?</span><i aria-hidden="true"></i></summary>
+          <p class="mono">YES. WE ARE REMOTE-FIRST AND WORK WITH CLIENTS ACROSS TIME ZONES, WITH SHARED SLACK CHANNELS AND WEEKLY CHECK-INS.</p>
+        </details>
+        <details class="faq__item">
+          <summary><span>How do we get started?</span><i aria-hidden="true"></i></summary>
+          <p class="mono">SEND US A MESSAGE BELOW. WE WILL BOOK A FREE 30-MINUTE DISCOVERY CALL, THEN SEND A TAILORED PROPOSAL WITHIN A FEW DAYS.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="contact" id="contact">
+      <div class="contact__left">
+        <span class="mono">CONTACT US</span>
+        <h2 class="pixel contact__title" data-scramble>LET’S<br/>TALK</h2>
+        <div class="contact__info">
+          <div><span class="label-sm">Email</span><a class="mono" href="mailto:hello@loopwiselabs.ai">HELLO@LOOPWISELABS.AI</a></div>
+          <div><span class="label-sm">Hours</span><span class="mono">MONDAY — FRIDAY<br/>9:00 AM — 6:00 PM</span></div>
+          <div><span class="label-sm">Social</span>
+            <span class="mono social">
+              <a href="https://www.instagram.com/loopwiselabs/" target="_blank" rel="noopener">INSTAGRAM →</a><a href="https://x.com/LoopWiseLabs" target="_blank" rel="noopener">X / TWITTER →</a><a href="https://discord.gg/PsxSxHt3C" target="_blank" rel="noopener">DISCORD →</a>
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Formspree form mdezelqq — delivers to hello@loopwiselabs.ai -->
+      <form class="form" id="contactForm" action="https://formspree.io/f/mdezelqq" method="POST" data-to="hello@loopwiselabs.ai" novalidate>
+        <input type="hidden" name="_subject" value="New project enquiry — LoopWise website" />
+        <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
+        <label class="field"><span class="label-sm">Full Name</span><input type="text" name="name" required autocomplete="name" /></label>
+        <label class="field"><span class="label-sm">Email Address</span><input type="email" name="email" required autocomplete="email" /></label>
+        <label class="field"><span class="label-sm">Company Name</span><input type="text" name="company" autocomplete="organization" /></label>
+        <label class="field"><span class="label-sm">Service</span>
+          <select name="service" required>
+            <option value="">SELECT A SERVICE</option>
+            <option>AI IMPLEMENTATION &amp; TRANSFORMATION</option>
+            <option>AI VIDEO PRODUCTION &amp; RENDERING</option>
+            <option>WEBSITE DESIGN &amp; DEVELOPMENT</option>
+            <option>DIGITAL MARKETING &amp; ADVERTISING</option>
+            <option>AI AGENTS &amp; AUTOMATION</option>
+            <option>AI SEARCH OPTIMIZATION (SEO/GEO/AEO)</option>
+          </select>
+        </label>
+        <label class="field field--full"><span class="label-sm">Project Details</span><textarea name="message" rows="4"></textarea></label>
+        <button class="btn" type="submit"><span>SEND MESSAGE</span><span class="arrow">→</span></button>
+        <p class="form__status mono" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="footer__top">
+      <img src="assets/loopwise-mark.png" alt="" class="footer__mark" />
+      <nav class="footer__nav mono">
+        <a href="#services">SERVICES</a><a href="#process">PROCESS</a><a href="#why">WHY US</a><a href="#faq">FAQ</a><a href="#contact">CONTACT</a>
+      </nav>
+      <a href="#top" class="mono to-top">BACK TO TOP ↑</a>
+    </div>
+    <div class="footer__word pixel" aria-hidden="true">LOOPWISE</div>
+    <div class="footer__bottom mono">
+      <span>© <span id="year">2026</span> LOOPWISE. ALL RIGHTS RESERVED.</span>
+      <span>AI DIGITAL GROWTH AGENCY</span>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
