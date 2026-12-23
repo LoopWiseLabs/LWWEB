@@ -297,12 +297,27 @@
     requestAnimationFrame(loop);
   }
 
-  /* ---------- keep videos playing (iOS low-power can pause) ---------- */
-  $$('video').forEach(v => {
-    v.muted = true;
+  /* ---------- autoplay videos on mobile too ----------
+     Muted + playsinline autoplays on iOS/Android. If the browser still blocks it
+     (e.g. iPhone Low Power Mode / Data Saver), start it on the first tap or touch,
+     and resume whenever it scrolls back into view or the tab becomes visible. */
+  const vids = $$('video');
+  const tryPlay = (v) => {
+    if (!v.paused) return;
+    v.muted = true; v.defaultMuted = true; v.playsInline = true;
     const p = v.play();
     if (p && p.catch) p.catch(() => {});
+  };
+  vids.forEach(v => {
+    v.setAttribute('muted', ''); v.setAttribute('playsinline', ''); v.setAttribute('webkit-playsinline', '');
+    v.addEventListener('canplay', () => tryPlay(v), { once: true });
+    tryPlay(v);
   });
+  const unlock = () => vids.forEach(tryPlay);
+  ['touchstart', 'touchend', 'click', 'keydown'].forEach(ev => document.addEventListener(ev, unlock, { passive: true }));
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) unlock(); });
+  const vidIO = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) tryPlay(e.target); }));
+  vids.forEach(v => vidIO.observe(v));
 
   /* ---------- contact form → Formspree ---------- */
   const form = $('#contactForm');
