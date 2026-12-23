@@ -135,16 +135,13 @@ body.menu-open .menu__list a { transform: none; }
 .asterisk { width: 92px; height: 92px; color: var(--accent); animation: spin 14s linear infinite; }
 @keyframes spin { to { transform: rotate(360deg); } }
 
-.hero__media { margin: 0; position: relative; aspect-ratio: 736 / 384; background: var(--white); overflow: hidden; }
-.hero__video {
-  display: block; width: 100%; height: 100%; object-fit: cover; background: var(--white);
-  filter: brightness(1.06) contrast(1.12);   /* whitens compression specks in the video */
-  /* soft fade on every edge so the video never shows a box (mobile browsers render video whites slightly differently) */
-  -webkit-mask-image: linear-gradient(to right, transparent, #000 7%, #000 93%, transparent), linear-gradient(to bottom, transparent, #000 9%, #000 91%, transparent);
-  -webkit-mask-composite: source-in;
-  mask-image: linear-gradient(to right, transparent, #000 7%, #000 93%, transparent), linear-gradient(to bottom, transparent, #000 9%, #000 91%, transparent);
-  mask-composite: intersect;
-}
+.hero__media { margin: 0; position: relative; aspect-ratio: 1920 / 1002; background: var(--white); overflow: hidden; }
+/* The video plays underneath; each frame is copied onto the canvas, which is composited
+   exactly like the page, so its white is the page's white on every device (no box). */
+.hero__video { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: cover; background: var(--white); }
+.hero__canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; background: var(--white); }
+.hero__canvas[hidden] { display: none; }
+.hero__cap { z-index: 2; }
 .hero__cap {
   position: absolute; left: 10px; bottom: 10px; font-size: 11px; color: var(--mute);
   display: flex; align-items: center; gap: 8px;

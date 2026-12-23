@@ -319,6 +319,45 @@
   const vidIO = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) tryPlay(e.target); }));
   vids.forEach(v => vidIO.observe(v));
 
+  /* ---------- hero video → canvas (same white as the page on every device) ---------- */
+  (() => {
+    const video = $('.hero__video'), canvas = $('.hero__canvas');
+    if (!video || !canvas) return;
+    const ctx = canvas.getContext('2d', { alpha: false });
+    if (!ctx) { canvas.hidden = true; return; }
+    const poster = new Image();
+    poster.src = video.getAttribute('poster');
+    let visible = true, w = 0, h = 0;
+
+    const size = () => {
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      const r = canvas.getBoundingClientRect();
+      w = canvas.width = Math.max(1, Math.round(r.width * dpr));
+      h = canvas.height = Math.max(1, Math.round(r.height * dpr));
+      paint();
+    };
+    const paint = () => {
+      ctx.fillStyle = '#ffffff';
+      ctx.fillRect(0, 0, w, h);
+      try {
+        if (video.readyState >= 2) ctx.drawImage(video, 0, 0, w, h);
+        else if (poster.complete && poster.naturalWidth) ctx.drawImage(poster, 0, 0, w, h);
+      } catch (err) { canvas.hidden = true; }   // fall back to the plain video
+    };
+    const loop = () => {
+      if (visible && !video.paused) paint();
+      if (video.requestVideoFrameCallback) video.requestVideoFrameCallback(loop);
+      else requestAnimationFrame(loop);
+    };
+    poster.onload = paint;
+    video.addEventListener('loadeddata', paint);
+    video.addEventListener('playing', paint);
+    new IntersectionObserver(es => { visible = es[0].isIntersecting; }).observe(canvas);
+    window.addEventListener('resize', size);
+    size();
+    loop();
+  })();
+
   /* ---------- contact form → Formspree ---------- */
   const form = $('#contactForm');
   const status = $('.form__status', form);
